@@ -1,0 +1,6 @@
+streamlit==1.45.1
+requests==2.32.3
+ollama==0.5.1
+youtube-transcript-api==1.1.1
+html2text==2025.4.15
+docling==2.35.0
